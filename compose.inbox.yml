@@ -1,0 +1,16 @@
+services:
+  inbox:
+    image: sentinel-foundation-ai
+    pull_policy: never
+    command: ["python", "-B", "/worker.py"]
+    volumes:
+      - ./infrastructure/prometheus/inbox.py:/worker.py:ro
+      - ./.local/inbox:/inbox
+    restart: unless-stopped
+    read_only: true
+    security_opt: ["no-new-privileges:true"]
+    healthcheck:
+      test: ["CMD","python","-c","import time,os;assert time.time()-os.path.getmtime('/inbox/ready')<90"]
+      interval: 20s
+      timeout: 10s
+      retries: 5

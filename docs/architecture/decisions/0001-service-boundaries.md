@@ -1,0 +1,2 @@
+# 0001 | Service boundaries
+Accepted for the local foundation. Java exposes the console API and owns domain state. Python serves authenticated internal requests and will run separate analytics workers. The browser uses a same-origin proxy. Keep inference optional. Use independent liveness and readiness to distinguish a slow dependency from a dead process. Keep local data services private. No release license has been selected.

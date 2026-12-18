@@ -1,0 +1,11 @@
+services:
+  ai:
+    environment:
+      AI_MODE: hybrid
+      AI_ALLOW_CLOUD: "true"
+      AI_CLOUD_FIRST: "true"
+      AI_CLOUD_FALLBACK: "false"
+      OPENAI_URL: https://api.openai.com/v1
+      OPENAI_MODEL: gpt-4o-mini
+      OPENAI_API_KEY: ${SENTINEL_OPENAI_API_KEY:?Set the scoped provider key}
+      GROQ_API_KEY: ""

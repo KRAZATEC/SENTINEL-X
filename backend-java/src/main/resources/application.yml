@@ -1,0 +1,29 @@
+spring:
+  flyway:
+    schemas: sentinel_core
+    default-schema: sentinel_core
+  jpa:
+    open-in-view: false
+    hibernate.ddl-auto: validate
+    properties.hibernate.default_schema: sentinel_core
+  jackson.deserialization.fail-on-unknown-properties: true
+  application.name: sentinel-api
+  datasource:
+    url: jdbc:postgresql://postgres:5432/sentinel?currentSchema=sentinel_core,public&connectTimeout=2&socketTimeout=2
+    username: sentinel
+    password: ${POSTGRES_PASSWORD}
+    hikari:
+      maximum-pool-size: 3
+      connection-timeout: 2000
+      initialization-fail-timeout: -1
+  data.redis:
+    host: redis
+    password: ${REDIS_PASSWORD}
+    connect-timeout: 2s
+    timeout: 2s
+management.endpoints.web.exposure.include: prometheus
+logging.structured.format.console: ecs
+server.shutdown: graceful
+
+spring.task.scheduling.pool.size: 3
+spring.flyway.connect-retries: 3

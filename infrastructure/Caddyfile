@@ -1,0 +1,5 @@
+{$SENTINEL_DOMAIN} {
+    encode gzip
+    header Strict-Transport-Security "max-age=86400"
+    reverse_proxy web:80
+}

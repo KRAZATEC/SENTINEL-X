@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 230" role="img" aria-label="Sentinel X — monitor predictions, investigate drift">
+<defs>
+<linearGradient id="bg"><stop stop-color="#081426"/><stop offset="1" stop-color="#102d46"/></linearGradient>
+<pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#72b9e0" opacity=".12"/></pattern>
+</defs>
+<rect width="1100" height="230" rx="18" fill="url(#bg)"/>
+<rect x="500" width="590" height="230" fill="url(#grid)"/>
+<g font-family="Segoe UI,Arial,sans-serif">
+<text x="48" y="56" fill="#64e8ce" font-size="15" letter-spacing="4">AI RELIABILITY</text>
+<text x="44" y="134" fill="#f4faff" font-size="74" font-weight="700" letter-spacing="2">SENTINEL <tspan fill="#64e8ce">X</tspan></text>
+<text x="48" y="181" font-size="21" fill="#bcd7ea">Monitor predictions. Investigate drift.</text>
+<path d="M565 148H1050" stroke="#9fbcd4" stroke-dasharray="5 6"/>
+<path d="M565 148l26 -8 25 15 25 -9 25 4 25 -11 25 17 25 -7 25 -3 25 8 25 -12" fill="none" stroke="#64e8ce" stroke-width="4"/>
+<path d="M816 142l25 -52 25 -14 25 12 25 -26 25 14 25 -6 25 16 25 -24 29 8" fill="none" stroke="#ffc26c" stroke-width="4"/>
+<circle cx="841" cy="90" r="12" stroke="#ffc26c" fill="#13334a" stroke-width="3"/>
+<text x="567" y="192" font-size="14" fill="#64e8ce" letter-spacing="2">BASELINE</text>
+<text x="870" y="192" font-size="14" fill="#ffc26c" letter-spacing="2">SHIFT DETECTED</text>
+</g></svg>

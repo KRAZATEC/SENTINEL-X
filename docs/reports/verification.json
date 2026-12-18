@@ -1,0 +1,52 @@
+[
+  {
+    "source": "release-unit.log",
+    "record": "18 passed, 1 warning in 60.36s (0:01:00)",
+    "log_updated_utc": "2026-12-18T14:43:29.3401285Z"
+  },
+  {
+    "source": "fix-api.log",
+    "record": "#12 170.9 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0",
+    "log_updated_utc": "2026-12-18T14:46:23.9392034Z"
+  },
+  {
+    "source": "release-web.log",
+    "record": "#13 164.5       Tests  1 passed (1)",
+    "log_updated_utc": "2026-12-18T15:05:41.9535939Z"
+  },
+  {
+    "source": "rerun.log",
+    "record": "5 passed in 121.35s (0:02:01)",
+    "log_updated_utc": "2026-12-18T15:14:55.0704899Z"
+  },
+  {
+    "source": "rerun.log",
+    "record": "PASS generated OpenAPI",
+    "log_updated_utc": "2026-12-18T15:14:55.0704899Z"
+  },
+  {
+    "source": "offline.log",
+    "record": "{'status': 'OK', 'model': 'smollm2:135m', 'provider': 'ollama', 'attempts': ['ollama'], 'latency_ms': 76896, 'usage': {'prompt_tokens': 16, 'completion_tokens': 12}}",
+    "log_updated_utc": "2026-12-18T15:08:34.8195966Z"
+  },
+  {
+    "source": "tracing.log",
+    "record": "PASS OTLP HTTP trace received and decoded 3",
+    "log_updated_utc": "2026-12-18T15:17:29.7498023Z"
+  },
+  {
+    "source": "tuned-smoke.log",
+    "record": "PASS Java to Python via web proxy",
+    "log_updated_utc": "2026-12-18T15:36:06.1007671Z"
+  },
+  {
+    "source": "tuned-smoke.log",
+    "record": "PASS Web shell",
+    "log_updated_utc": "2026-12-18T15:36:06.1007671Z"
+  },
+  {
+    "source": "tuned-smoke.log",
+    "record": "PASS Invalid credentials rejected",
+    "log_updated_utc": "2026-12-18T15:36:06.1007671Z"
+  }
+]

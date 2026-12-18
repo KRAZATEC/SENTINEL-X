@@ -1,0 +1,3 @@
+# Internal provider contract v1
+
+Async health_check returns available and capabilities with timestamp. Async generate accepts a request ID, model, bounded messages, temperature, token budget, optional tool specifications and deadline. Return provider, model, content, finish reason, optional tool calls, usage where known and elapsed milliseconds. Normalize errors as timeout, unavailable, rate limited, invalid request, invalid output or policy denied. Only transient failures qualify for retries within the original budget. Never execute tools during inference retries. No providers are implemented in Phase 1.

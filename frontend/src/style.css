@@ -1,0 +1,247 @@
+@import "tailwindcss";
+:root {
+  --bg: #0c1019;
+  --panel: #161f31;
+  --line: #2a364b;
+  --accent: #80acff;
+  --good: #69ddbf;
+  --bad: #ff978e;
+  --hint: #a1b0ca;
+  color: #edf3ff;
+}
+.light {
+  --bg: #f7f9fc;
+  --panel: #eaf1fc;
+  --line: #cfdaec;
+  --accent: #2450b0;
+  --good: #006552;
+  --bad: #ac241d;
+  --hint: #4c607b;
+  color: #172039;
+}
+* {
+  border-color: var(--line);
+}
+p {
+  color: var(--hint);
+}
+.surface {
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  background: var(--panel);
+  overflow: hidden;
+}
+.auth {
+  margin: clamp(28px, 9vh, 96px) auto 0;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  box-shadow: 0 20px 80px #060b191c;
+}
+.auth form,
+.map {
+  padding: clamp(22px, 4vw, 46px);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 20px;
+}
+.map {
+  background: radial-gradient(circle at 50% 32%, #173863, #101c36 72%);
+  color: white;
+}
+.map p {
+  color: #b1c9f1;
+  line-height: 1.6;
+}
+.map small {
+  color: #92bdff;
+}
+.map h2 {
+  margin: 10px 0;
+}
+h1 {
+  font-size: 2.1rem;
+  letter-spacing: -0.04em;
+  font-weight: 600;
+  margin: 12px 0 24px;
+}
+.auth h1 {
+  margin: -10px 0 4px;
+}
+h2 {
+  font-size: 1.35rem;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+small {
+  font: 12px monospace;
+  letter-spacing: 0.08em;
+  color: var(--accent);
+  overflow-wrap: anywhere;
+}
+label {
+  font-size: 14px;
+  display: grid;
+  gap: 7px;
+  flex: 1;
+  min-width: 0;
+}
+input,
+select {
+  background: var(--bg);
+  border: 1px solid var(--line);
+  padding: 11px 13px;
+  border-radius: 9px;
+  min-width: 0;
+  width: 100%;
+  color: inherit;
+}
+button {
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  padding: 8px;
+  color: var(--accent);
+}
+button:hover {
+  text-decoration: underline;
+}
+button:disabled {
+  opacity: 0.55;
+  cursor: wait;
+}
+.primary {
+  color: white;
+  background: #2861d9;
+  border-radius: 9px;
+  padding: 11px 17px;
+}
+.primary:hover {
+  background: #1b4ec1;
+  text-decoration: none;
+}
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+}
+.row label {
+  min-width: min(200px, 100%);
+}
+.projects {
+  padding: 24px;
+}
+.projects form,
+.projects > p,
+.entry {
+  border-top: 1px solid var(--line);
+  margin-top: 18px;
+  padding-top: 18px;
+  overflow-wrap: anywhere;
+}
+.projects p,
+.auth p {
+  font-size: 14px;
+}
+[role="alert"] {
+  color: var(--bad);
+}
+@media (max-width: 700px) {
+  .auth {
+    grid-template-columns: 1fr;
+  }
+  .map {
+    display: none;
+  }
+  .projects {
+    padding: 16px;
+  }
+}
+.sx-ops {
+  margin: 20px 0;
+  background: var(--bg);
+  padding: 20px;
+  border-radius: 16px;
+  display: grid;
+  gap: 18px;
+  overflow-wrap: anywhere;
+  min-width: 0;
+}
+.sx-ops nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 12px;
+}
+.sx-ops nav button {
+  color: var(--hint);
+  padding: 8px 11px;
+}
+.sx-ops nav [aria-current] {
+  background: #235dd0;
+  color: white;
+  border-radius: 8px;
+}
+.sx-ops h3 {
+  font-size: 17px;
+  font-weight: 600;
+  margin: 12px 0;
+}
+.sx-ops pre {
+  font-size: 12px;
+  padding: 14px;
+  white-space: pre-wrap;
+  overflow: auto;
+  max-height: 400px;
+  background: var(--bg);
+  border-radius: 8px;
+}
+.sx-panel,
+.sx-stat {
+  padding: 16px;
+  border-radius: 12px;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  min-width: 0;
+}
+.sx-stat b {
+  font-size: 30px;
+}
+.sx-row {
+  padding: 14px 0;
+  border-top: 1px solid var(--line);
+}
+.sx-form {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  gap: 10px;
+  padding: 14px 0;
+}
+.sx-form label {
+  min-width: min(160px, 100%);
+  text-transform: capitalize;
+}
+.sx-form textarea {
+  min-width: 0;
+  border: 1px solid var(--line);
+  padding: 10px;
+  border-radius: 8px;
+  background: var(--bg);
+}
+.sx-ops summary {
+  cursor: pointer;
+  color: var(--accent);
+  font-size: 14px;
+  margin: 8px 0;
+}
+.sx-ops button {
+  margin: 2px;
+}

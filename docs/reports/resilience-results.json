@@ -1,0 +1,37 @@
+{
+  "frontendAudit": {
+    "info": 0,
+    "low": 0,
+    "moderate": 0,
+    "high": 0,
+    "critical": 0,
+    "total": 0
+  },
+  "resilience.log": [
+    "Worker restart recovery seconds 41.89",
+    "{\"concurrency\": 2, \"seconds\": 120.49, \"accepted\": 78, \"errors\": 0, \"p95_ms\": 797, \"first_error\": []}",
+    "{\"concurrency\": 6, \"seconds\": 30.01, \"accepted\": 90, \"errors\": 0, \"p95_ms\": 516, \"first_error\": []}",
+    "Submitted and completed windows 170|170",
+    "PASS PostgreSQL restore counts SET 1|1|0|0|0|0|170"
+  ],
+  "switch.log": [
+    "PASS route green and API",
+    "PASS route blue and API",
+    "PASS route blue and API"
+  ],
+  "hybrid-unit.log": [
+    "19 passed, 1 warning in 81.92s (0:01:21)"
+  ],
+  "inbox": [
+    {
+      "time": "2026-12-18T23:52:04.470064+05:30",
+      "name": "SyntheticDeliveryCheck",
+      "state": "firing"
+    },
+    {
+      "time": "2026-12-18T23:52:14.851959+05:30",
+      "name": "SyntheticDeliveryCheck",
+      "state": "resolved"
+    }
+  ]
+}
